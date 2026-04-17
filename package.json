@@ -1,0 +1,18 @@
+{
+  "name": "social-media-web-app-mern-stack-",
+  "version": "1.0.0",
+  "description": "This project is a full-stack social media web application 🌐 that has been developed using the **MERN stack 🖥️** and **Rest API 🚀**, In this social media platform where you can share posts, like/unlike posts, Follow/Unfollow users and more.",
+  "main": "index.js",
+  "scripts": {
+    "server": "cd Server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
